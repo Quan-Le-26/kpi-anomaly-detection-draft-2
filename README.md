@@ -6,9 +6,9 @@ Original Figma design: https://www.figma.com/design/qfq0jcvw1psTtYxJATUvlr/Quan-
 
 ## 🚀 Live Demo
 
-**[View Live Prototype](https://YOUR_USERNAME.github.io/kpi-anomaly-detection/)**
+**[View Live Prototype](https://quan-le-26.github.io/kpi-anomaly-detection/)**
 
-*(Replace YOUR_USERNAME with your GitHub username after deployment)*
+The prototype is now live and ready to share!
 
 ## ✨ Features
 
